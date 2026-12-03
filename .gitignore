@@ -1,0 +1,27 @@
+# Build products
+*.o
+*.mod
+lqcc
+hf.x*
+
+# Copies of basis files made inside test verification folders
+tests/runs/verify_*/**/*.dat
+
+# Output of tests/run_regression.py (regenerated on every run)
+tests/regression_out/
+
+# Editor swap files
+*.swp
+
+# Python bytecode
+__pycache__/
+
+# macOS Finder metadata
+.DS_Store
+
+# Run logs written by the batch scripts (progress.txt, *.progress)
+progress.txt
+*.progress
+
+# Local scratch
+lis_fi

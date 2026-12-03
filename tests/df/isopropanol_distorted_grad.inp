@@ -1,0 +1,22 @@
+12
+isopropanol_distorted def2-SVP: DF-RHF nuclear gradient (GRADIENT Y), tight SCF, against PySCF
+DENSITYFIT Y
+GRADIENT Y
+USEDENSITYSUPGUESS Y
+ECONVTHR           1.d-11
+PCONVTHR           1.d-9
+INTTHRESH          1.d-12
+PRINT              2
+GEOMETRY
+ C      0.650068     1.197552     1.912332
+ C      2.183668     1.679651     2.096111
+ C      2.983104     1.160669     1.037959
+ O      2.164619     3.010380     2.073180
+ H      0.153048     1.561241     0.955246
+ H      0.618115     0.156849     2.063214
+ H      0.071804     1.699925     2.848281
+ H      2.536005     1.289028     3.063559
+ H      2.880069    -0.024851     1.015665
+ H      2.462506     1.400108     0.109641
+ H      3.948425     1.545667     1.098233
+ H      1.690169     3.450560     2.789689

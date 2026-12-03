@@ -1,0 +1,15 @@
+# stem input basis threads [aux]  -- in-core integral timings, 1 thread (table 1)
+isopropanol_631Gdp_1 isopropanol.inp 631Gdp.dat 1
+isopropanol_631Gdp_1_nostore isopropanol_timing.inp 631Gdp.dat 1
+isopropanol_DEF2SVP_1 isopropanol.inp DEF2SVP.dat 1
+isopropanol_DEF2SVP_1_nostore isopropanol_timing.inp DEF2SVP.dat 1
+anisole_631Gdp_1 anisole.inp 631Gdp.dat 1
+anisole_631Gdp_1_nostore anisole_timing.inp 631Gdp.dat 1
+anisole_DEF2SVP_1 anisole.inp DEF2SVP.dat 1
+anisole_DEF2SVP_1_nostore anisole_timing.inp DEF2SVP.dat 1
+camphor_631Gdp_1 camphor.inp 631Gdp.dat 1
+camphor_631Gdp_1_nostore camphor_timing.inp 631Gdp.dat 1
+camphor_DEF2SVP_1 camphor.inp DEF2SVP.dat 1
+camphor_DEF2SVP_1_nostore camphor_timing.inp DEF2SVP.dat 1
+cholesterol_631Gdp_1_nostore cholesterol_timing.inp 631Gdp.dat 1
+cholesterol_DEF2SVP_1_nostore cholesterol_timing.inp DEF2SVP.dat 1

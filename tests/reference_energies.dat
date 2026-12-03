@@ -1,0 +1,133 @@
+# ============================================================================
+# reference_energies.dat  --  regression + validation contract for the HF code
+# ============================================================================
+# GENERATED FILE. Do not edit by hand: regenerate with
+#     python3 tests/runs/build_reference_table.py > tests/reference_energies.dat
+# The header comes from tests/runs/reference_header.txt, the rows from the
+# outputs in tests/runs/ (inputs written by tests/runs/make_run_inputs.py from
+# the geometries in tests/geometries/) and the PySCF energies in
+# tests/*_ref_energies.out (made by tests/make_reference_energies_*.py).
+#
+# PURPOSE. Two different jobs, deliberately kept as two columns:
+#
+#   E_golden   = this code's OWN converged total energy (Eh). Regression
+#                target: a later build must reproduce it to REG_TOL. Catches
+#                code drift (a dropped integral class, a normalization slip,
+#                a convergence-logic change).
+#
+#   E_extref   = PySCF RHF total energy, same geometry and basis (spherical
+#                5d, all-electron, conv_tol 1e-11, direct_scf_tol 1e-14).
+#                Validation target: the code must agree to VAL_TOL. Catches
+#                physics errors. PySCF values are given to 8 decimals, so
+#                agreement below ~5e-9 cannot be resolved.
+#
+# THRESHOLD SETS (SET column). A row is identified by (molecule, basis, SET).
+# All runs: RHF, SAD guess. The shell-pair cutoff (keep a pair if
+# Q_ab * Q_max >= INTTHRESH, Q_ab = Schwarz factor, see cmpt2e_diag.f90) and
+# the primitive-pair cutoff (1e-4 * INTTHRESH) both follow from INTTHRESH.
+#
+#   default : INTTHRESH 1e-12, ECONVTHR 1e-9, PCONVTHR 1e-7 -- the code's
+#             built-in defaults. REG_TOL 1e-7, VAL_TOL 5e-8.
+#             Observed |E - E_PySCF| <= 5e-9 for every molecule and basis
+#             (cholesterol included), i.e. at PySCF's rounding limit.
+#             Use this set for the regression harness.
+#
+#   loose   : INTTHRESH 1e-10, ECONVTHR 1e-7, PCONVTHR 1e-5.
+#             REG_TOL 1e-6, VAL_TOL 1e-8 * N_atoms.
+#             Observed |E - E_default| <= 3e-9 per atom (valinomycin 4.6e-7,
+#             cholesterol def2-SVP 2.2e-7), mostly negative: dropped Coulomb
+#             contributions lower the energy. 9-13 SCF cycles vs 13-22.
+#             The looser convergence criteria are needed: in an incremental
+#             direct SCF with INTTHRESH 1e-10 the energy and the DIIS error
+#             cannot drop below the noise left by the dropped integrals
+#             (about 1e-7 Eh for cholesterol). With ECONVTHR 1e-9 and
+#             PCONVTHR 1e-7, 12 of these 23 runs never converged; see
+#             tests/loose_noise_floor/.
+#
+#   df      : default thresholds + DENSITYFIT Y (density-fitted RHF,
+#             auxiliary basis def2-universal-jkfit, DEF2UJKFIT.dat), def2-SVP
+#             only. REG_TOL 1e-7, VAL_TOL 5e-8. For these rows E_extref is
+#             the PySCF DF-RHF energy (same auxiliary basis, Coulomb metric;
+#             tests/df_reference_energies_pyscf.out, made by
+#             tests/make_reference_energies_df.py), not exact RHF; the
+#             fitting error itself is E_golden(df) - E_golden(default).
+#
+# CROSS-CHECKS. Isopropanol 6-31G(d,p) and anisole def2-SVP are run both
+# in-core and direct (NOTE column: direct - incore): ~1e-10 for default.
+#
+# VALINOMYCIN (168 atoms, 882 basis functions with 6-31G): 6-31G only.
+# PySCF value from tests/make_reference_energies_valinomycin.py (direct SCF,
+# ERIs never stored, ~25 min on 6 threads). Full suite only; the quick suite
+# skips it.
+#
+# STATUS field:
+#   CONFIRMED   = converged run (output printed "SCF Converged").
+#   PROVISIONAL = run stopped at the iteration limit; last energy kept for
+#                 information only.
+#
+# NUCLEAR REPULSION: E_nuc_ref is this code's value. Code and PySCF agree to
+# a relative 4e-11 or better (absolute <5e-7, the largest for valinomycin,
+# E_nuc = 14529 Eh): the two codes' Bohr/Angstrom constants differ in the last
+# digits, too little to matter for the total energies. A mismatch larger
+# than ~1e-5 means a units/geometry problem.
+#
+# RUNNING THE BIG JOBS: direct runs with >~600 basis functions need a larger
+# OpenMP thread stack, e.g. OMP_STACKSIZE=64M, or they crash with SIGBUS at
+# the first Fock build (see tests/runs/run_jobs.sh).
+#
+# NOTE column: dE = E_golden - E_extref; mode and SCF cycles; source output.
+#
+# Columns (whitespace-separated; '#' comments ignored):
+# molecule    basis     SET      E_golden          E_extref          E_nuc_ref        REG_TOL  VAL_TOL  STATUS        NOTE
+# ----------------------------------------------------------------------------
+# --- isopropanol (12 atoms) ---
+isopropanol   6-31G     default  -193.0352212145   -193.03522121     134.402569078    1e-7     5e-08    CONFIRMED     dE=-4.5e-09; incore, 13 it; runs/isopropanol_default_incore_631G.out
+isopropanol   6-31Gd    default  -193.1122848037   -193.11228480     134.402569078    1e-7     5e-08    CONFIRMED     dE=-3.7e-09; incore, 14 it; runs/isopropanol_default_incore_631Gd.out
+isopropanol   6-31Gdp   default  -193.1305244562   -193.13052446     134.402569078    1e-7     5e-08    CONFIRMED     dE=+3.8e-09; incore, 15 it; runs/isopropanol_default_incore_631Gdp.out; direct-incore=+0.0e+00
+isopropanol   6-311Gdp  default  -193.1727703656   -193.17277037     134.402569078    1e-7     5e-08    CONFIRMED     dE=+4.4e-09; incore, 14 it; runs/isopropanol_default_incore_6311Gdp.out
+isopropanol   def2-SVP  default  -192.9778802120   -192.97788021     134.402569078    1e-7     5e-08    CONFIRMED     dE=-2.0e-09; incore, 13 it; runs/isopropanol_default_incore_def2svp.out
+isopropanol   6-31G     loose    -193.0352212142   -193.03522121     134.402569078    1e-6     1.2e-07  CONFIRMED     dE=-4.2e-09; incore, 9 it; runs/isopropanol_loose_incore_631G.out
+isopropanol   6-31Gd    loose    -193.1122848036   -193.11228480     134.402569078    1e-6     1.2e-07  CONFIRMED     dE=-3.6e-09; incore, 10 it; runs/isopropanol_loose_incore_631Gd.out
+isopropanol   6-31Gdp   loose    -193.1305244555   -193.13052446     134.402569078    1e-6     1.2e-07  CONFIRMED     dE=+4.5e-09; incore, 10 it; runs/isopropanol_loose_incore_631Gdp.out; direct-incore=-9.8e-09
+isopropanol   6-311Gdp  loose    -193.1727703646   -193.17277037     134.402569078    1e-6     1.2e-07  CONFIRMED     dE=+5.4e-09; incore, 10 it; runs/isopropanol_loose_incore_6311Gdp.out
+isopropanol   def2-SVP  loose    -192.9778802120   -192.97788021     134.402569078    1e-6     1.2e-07  CONFIRMED     dE=-2.0e-09; incore, 10 it; runs/isopropanol_loose_incore_def2svp.out
+isopropanol   def2-SVP  df       -192.9777837391   -192.9777837391   134.402569078    1e-7     5e-08    CONFIRMED     dE=+0.0e+00; incore, 14 it; runs/isopropanol_df_incore_def2svp.out
+# --- anisole (16 atoms) ---
+anisole       6-31G     default  -344.4480696560   -344.44806966     345.192231415    1e-7     5e-08    CONFIRMED     dE=+4.0e-09; direct, 16 it; runs/anisole_default_direct_631G.out
+anisole       6-31Gd    default  -344.5798940132   -344.57989401     345.192231415    1e-7     5e-08    CONFIRMED     dE=-3.2e-09; direct, 16 it; runs/anisole_default_direct_631Gd.out
+anisole       6-31Gdp   default  -344.5942150068   -344.59421501     345.192231415    1e-7     5e-08    CONFIRMED     dE=+3.2e-09; direct, 16 it; runs/anisole_default_direct_631Gdp.out
+anisole       6-311Gdp  default  -344.6611278434   -344.66112784     345.192231415    1e-7     5e-08    CONFIRMED     dE=-3.4e-09; direct, 17 it; runs/anisole_default_direct_6311Gdp.out
+anisole       def2-SVP  default  -344.3280299986   -344.32803000     345.192231415    1e-7     5e-08    CONFIRMED     dE=+1.4e-09; incore, 16 it; runs/anisole_default_incore_def2svp.out; direct-incore=-3.0e-10
+anisole       6-31G     loose    -344.4480696634   -344.44806966     345.192231415    1e-6     1.6e-07  CONFIRMED     dE=-3.4e-09; direct, 10 it; runs/anisole_loose_direct_631G.out
+anisole       6-31Gd    loose    -344.5798940187   -344.57989401     345.192231415    1e-6     1.6e-07  CONFIRMED     dE=-8.7e-09; direct, 11 it; runs/anisole_loose_direct_631Gd.out
+anisole       6-31Gdp   loose    -344.5942150046   -344.59421501     345.192231415    1e-6     1.6e-07  CONFIRMED     dE=+5.4e-09; direct, 11 it; runs/anisole_loose_direct_631Gdp.out
+anisole       6-311Gdp  loose    -344.6611278526   -344.66112784     345.192231415    1e-6     1.6e-07  CONFIRMED     dE=-1.3e-08; direct, 11 it; runs/anisole_loose_direct_6311Gdp.out
+anisole       def2-SVP  loose    -344.3280299947   -344.32803000     345.192231415    1e-6     1.6e-07  CONFIRMED     dE=+5.3e-09; incore, 11 it; runs/anisole_loose_incore_def2svp.out; direct-incore=+4.0e-10
+anisole       def2-SVP  df       -344.3278099921   -344.3278099921   345.192231415    1e-7     5e-08    CONFIRMED     dE=+0.0e+00; incore, 16 it; runs/anisole_df_incore_def2svp.out
+# --- camphor (27 atoms) ---
+camphor       6-31G     default  -462.6433304954   -462.64333050     684.079324410    1e-7     5e-08    CONFIRMED     dE=+4.6e-09; direct, 16 it; runs/camphor_default_direct_631G.out
+camphor       6-31Gd    default  -462.8384356525   -462.83843565     684.079324410    1e-7     5e-08    CONFIRMED     dE=-2.5e-09; direct, 17 it; runs/camphor_default_direct_631Gd.out
+camphor       6-31Gdp   default  -462.8647139796   -462.86471398     684.079324410    1e-7     5e-08    CONFIRMED     dE=+4.0e-10; direct, 18 it; runs/camphor_default_direct_631Gdp.out
+camphor       6-311Gdp  default  -462.9490524470   -462.94905245     684.079324410    1e-7     5e-08    CONFIRMED     dE=+3.0e-09; direct, 17 it; runs/camphor_default_direct_6311Gdp.out
+camphor       def2-SVP  default  -462.5025907244   -462.50259072     684.079324410    1e-7     5e-08    CONFIRMED     dE=-4.4e-09; direct, 17 it; runs/camphor_default_direct_def2svp.out
+camphor       6-31G     loose    -462.6433305229   -462.64333050     684.079324410    1e-6     2.7e-07  CONFIRMED     dE=-2.3e-08; direct, 11 it; runs/camphor_loose_direct_631G.out
+camphor       6-31Gd    loose    -462.8384357016   -462.83843565     684.079324410    1e-6     2.7e-07  CONFIRMED     dE=-5.2e-08; direct, 11 it; runs/camphor_loose_direct_631Gd.out
+camphor       6-31Gdp   loose    -462.8647140347   -462.86471398     684.079324410    1e-6     2.7e-07  CONFIRMED     dE=-5.5e-08; direct, 13 it; runs/camphor_loose_direct_631Gdp.out
+camphor       6-311Gdp  loose    -462.9490524613   -462.94905245     684.079324410    1e-6     2.7e-07  CONFIRMED     dE=-1.1e-08; direct, 12 it; runs/camphor_loose_direct_6311Gdp.out
+camphor       def2-SVP  loose    -462.5025907747   -462.50259072     684.079324410    1e-6     2.7e-07  CONFIRMED     dE=-5.5e-08; direct, 11 it; runs/camphor_loose_direct_def2svp.out
+camphor       def2-SVP  df       -462.5023770584   -462.5023770584   684.079324410    1e-7     5e-08    CONFIRMED     dE=+0.0e+00; incore, 17 it; runs/camphor_df_incore_def2svp.out
+# --- cholesterol (74 atoms) ---
+cholesterol   6-31G     default  -1123.5739290182  -1123.57392902    2745.047455320   1e-7     5e-08    CONFIRMED     dE=+1.8e-09; direct, 15 it; runs/cholesterol_default_direct_631G.out
+cholesterol   6-31Gd    default  -1124.0303647150  -1124.03036471    2745.047455320   1e-7     5e-08    CONFIRMED     dE=-5.0e-09; direct, 15 it; runs/cholesterol_default_direct_631Gd.out
+cholesterol   6-31Gdp   default  -1124.1089522544  -1124.10895225    2745.047455320   1e-7     5e-08    CONFIRMED     dE=-4.4e-09; direct, 16 it; runs/cholesterol_default_direct_631Gdp.out
+cholesterol   6-311Gdp  default  -1124.3003603784  -1124.30036038    2745.047455320   1e-7     5e-08    CONFIRMED     dE=+1.6e-09; direct, 16 it; runs/cholesterol_default_direct_6311Gdp.out
+cholesterol   def2-SVP  default  -1123.2325214407  -1123.23252144    2745.047455320   1e-7     5e-08    CONFIRMED     dE=-7.0e-10; direct, 15 it; runs/cholesterol_default_direct_def2svp.out
+cholesterol   6-31G     loose    -1123.5739290610  -1123.57392902    2745.047455320   1e-6     7.4e-07  CONFIRMED     dE=-4.1e-08; direct, 10 it; runs/cholesterol_loose_direct_631G.out
+cholesterol   6-31Gd    loose    -1124.0303647686  -1124.03036471    2745.047455320   1e-6     7.4e-07  CONFIRMED     dE=-5.9e-08; direct, 10 it; runs/cholesterol_loose_direct_631Gd.out
+cholesterol   6-31Gdp   loose    -1124.1089523203  -1124.10895225    2745.047455320   1e-6     7.4e-07  CONFIRMED     dE=-7.0e-08; direct, 11 it; runs/cholesterol_loose_direct_631Gdp.out
+cholesterol   6-311Gdp  loose    -1124.3003604218  -1124.30036038    2745.047455320   1e-6     7.4e-07  CONFIRMED     dE=-4.2e-08; direct, 12 it; runs/cholesterol_loose_direct_6311Gdp.out
+cholesterol   def2-SVP  loose    -1123.2325216639  -1123.23252144    2745.047455320   1e-6     7.4e-07  CONFIRMED     dE=-2.2e-07; direct, 10 it; runs/cholesterol_loose_direct_def2svp.out
+cholesterol   def2-SVP  df       -1123.2321633959  -1123.2321633960  2745.047455320   1e-7     5e-08    CONFIRMED     dE=+1.0e-10; incore, 15 it; runs/cholesterol_df_incore_def2svp.out
+# --- valinomycin (168 atoms) ---
+valinomycin   6-31G     default  -3769.6685475587  -3769.66854756    14528.571247821  1e-7     5e-08    CONFIRMED     dE=+1.3e-09; direct, 22 it; runs/valinomycin_default_direct_631G.out
+valinomycin   6-31G     loose    -3769.6685480136  -3769.66854756    14528.571247821  1e-6     1.7e-06  CONFIRMED     dE=-4.5e-07; direct, 13 it; runs/valinomycin_loose_direct_631G.out

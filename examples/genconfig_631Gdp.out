@@ -1,0 +1,816 @@
+ Atom labels, nuclear charge, coordinates (Angstrom):
+ o   8.0    0.000000    0.000000    0.000000
+
+  Direct SCF:             F
+  UHF:                    T
+  Integral check:         F
+  Generate atom configs:  T
+  Density superposition:  F
+  Level shift:            F
+  Molecular charge:          0
+  Spin multiplicity:         1
+  Alpha electrons:           0
+  Beta electrons:            0
+  Print level:               1
+  Core orbitals:             0
+  Energy conv. threshold:   1.00E-09
+  Density conv. threshold:  1.00E-06
+  Integral threshold:       1.00E-11
+  Shell threshold:          1.00E-11
+  Prim pair threshold:      1.00E-14
+
+Nuclear repulsion energy (Eh):       0.0000000
+Alpha / beta occupied orbitals:      0     0
+Preamble (input, basis set setup):  0 min   0.005 sec
+
+GENCONFIG: generating atomic density matrices.
+  Output file: 631Gdp_w_dens.dat
+
+  Element: h   Z=  1   mult=  2
+
+ Basis set overview:
+  Contracted shells  S / P / D / L:     2    1    0    0
+  Primitive shells   S / P / D / L:     4    1    0    0
+  Total shells:      3   Primitives:      7   Contracted BFs:      5
+    nb=  5
+Total contracted shell pairs:         6
+Total significant prim pairs:        18
+Diagonal two-electron integrals:  0 min   0.013 sec
+ Significant / Total shell pairs by type:
+  SS:       3/      3   SP:       2/      2
+  SD:       0/      0   SL:       0/      0
+  PP:       1/      1   PD:       0/      0
+  PL:       0/      0   DD:       0/      0
+  DL:       0/      0   LL:       0/      0
+Significant shell pairs after screening:        6
+Diagonal shell pairs for direct SCF:            3
+ Significant / Total  number of each type of shell pairs:
+  SS:        3/       3   SP:        2/       2
+  SD:        0/       0   SL:        0/       0
+  PP:        1/       1   PD:        0/       0
+  PL:        0/       0   DD:        0/       0
+  DL:        0/       0   LL:        0/       0
+ Based on Schwartz screen values for each shell, the number of integrals has been estimated:
+         203  vs. a theoretical maximum of          120
+
+ Type of shell quadruples, Total number, n. based on sig, number screened
+(ss|ss)           3           3           0
+(ss|sp)           6           6           0
+(ss|pp)           3           3           0
+(sp|sp)           1           1           0
+(sp|pp)           2           2           0
+(pp|pp)           0           0           0
+
+ Starting atomic UHF cycles: cycle, etot, deltae, deltapa, deltapb
+  1       -0.4982329107       -0.4982329107        0.0000000000        0.0000000000
+  2       -0.4982329107        0.0000000000        0.0000000000        0.0000000000
+ Atomic SCF Converged
+ Final Alpha Eigenvalues:
+    -0.49823     0.91619     2.23090     2.23090     2.23090
+ Final Beta  Eigenvalues:
+     0.09502     1.10807     2.36586     2.36586     2.36586
+  Element: he   Z=  2   mult=  1
+
+ Basis set overview:
+  Contracted shells  S / P / D / L:     2    1    0    0
+  Primitive shells   S / P / D / L:     4    1    0    0
+  Total shells:      3   Primitives:      7   Contracted BFs:      5
+    nb=  5
+Total contracted shell pairs:         6
+Total significant prim pairs:        18
+Diagonal two-electron integrals:  0 min   0.001 sec
+ Significant / Total shell pairs by type:
+  SS:       3/      3   SP:       2/      2
+  SD:       0/      0   SL:       0/      0
+  PP:       1/      1   PD:       0/      0
+  PL:       0/      0   DD:       0/      0
+  DL:       0/      0   LL:       0/      0
+Significant shell pairs after screening:        6
+Diagonal shell pairs for direct SCF:            3
+ Significant / Total  number of each type of shell pairs:
+  SS:        3/       3   SP:        2/       2
+  SD:        0/       0   SL:        0/       0
+  PP:        1/       1   PD:        0/       0
+  PL:        0/       0   DD:        0/       0
+  DL:        0/       0   LL:        0/       0
+ Based on Schwartz screen values for each shell, the number of integrals has been estimated:
+         203  vs. a theoretical maximum of          120
+
+ Type of shell quadruples, Total number, n. based on sig, number screened
+(ss|ss)           3           3           0
+(ss|sp)           6           6           0
+(ss|pp)           3           3           0
+(sp|sp)           1           1           0
+(sp|pp)           2           2           0
+(pp|pp)           0           0           0
+
+ Starting atomic UHF cycles: cycle, etot, deltae, deltapa, deltapb
+  1       -2.7419068035       -2.7419068035        0.0000000000        0.0000000000
+  2       -2.7957774075       -0.0538706040        0.0000000000        0.0000000000
+  3       -2.8246767366       -0.0288993291        0.0000000000        0.0000000000
+  4       -2.8396910309       -0.0150142942        0.0000000000        0.0000000000
+  5       -2.8473603542       -0.0076693233        0.0000000000        0.0000000000
+ Starting DIIS
+  6       -2.8512415988       -0.0038812446        0.0000000000        0.0000000000
+  7       -2.8551604109       -0.0039188121        0.0000000000        0.0000000000
+  8       -2.8551604262       -0.0000000153        0.0000000000        0.0000000000
+  9       -2.8551604262       -0.0000000000        0.0000000000        0.0000000000
+ Atomic SCF Converged
+ Final Alpha Eigenvalues:
+    -0.91413     1.39986     2.18200     2.18200     2.18200
+ Final Beta  Eigenvalues:
+    -0.91413     1.39986     2.18200     2.18200     2.18200
+  Element: li   Z=  3   mult=  2
+
+ Basis set overview:
+  Contracted shells  S / P / D / L:     1    0    1    2
+  Primitive shells   S / P / D / L:     6    0    1    4
+  Total shells:      4   Primitives:     27   Contracted BFs:     14
+    nb= 14
+Total contracted shell pairs:        10
+Total significant prim pairs:        84
+Diagonal two-electron integrals:  0 min   0.001 sec
+ Significant / Total shell pairs by type:
+  SS:       1/      1   SP:       0/      0
+  SD:       1/      1   SL:       2/      2
+  PP:       0/      0   PD:       0/      0
+  PL:       0/      0   DD:       1/      1
+  DL:       2/      2   LL:       3/      3
+Significant shell pairs after screening:       10
+Diagonal shell pairs for direct SCF:            4
+ Significant / Total  number of each type of shell pairs:
+  SS:        1/       1   SP:        0/       0
+  SD:        1/       1   SL:        2/       2
+  PP:        0/       0   PD:        0/       0
+  PL:        0/       0   DD:        1/       1
+  DL:        2/       2   LL:        3/       3
+ Based on Schwartz screen values for each shell, the number of integrals has been estimated:
+        9506  vs. a theoretical maximum of         5565
+
+ Type of shell quadruples, Total number, n. based on sig, number screened
+(ss|ss)           0           0           0
+(ss|sd)           1           1           0
+(ss|sl)           2           2           0
+(ss|dd)           1           1           0
+(ss|dl)           2           2           0
+(ss|ll)           3           3           0
+(sd|sd)           0           0           0
+(sd|sl)           2           2           0
+(sd|dd)           1           1           0
+(sd|dd)           2           2           0
+(sd|ll)           3           3           0
+(sl|sl)           1           1           0
+(sl|dd)           2           2           0
+(sl|dl)           4           4           0
+(sl|ll)           6           6           0
+(dd|dd)           0           0           0
+(dd|dl)           2           2           0
+(dd|ll)           3           3           0
+(dl|dl)           1           1           0
+(dl|ll)           6           6           0
+(ll|ll)           3           3           0
+
+ Starting atomic UHF cycles: cycle, etot, deltae, deltapa, deltapb
+  1       -7.3872996537       -7.3872996537        0.0000000000        0.0000000000
+  2       -7.4028910659       -0.0155914122        0.0000000000        0.0000000000
+  3       -7.4139183568       -0.0110272908        0.0000000000        0.0000000000
+  4       -7.4210231810       -0.0071048242        0.0000000000        0.0000000000
+  5       -7.4253577407       -0.0043345598        0.0000000000        0.0000000000
+ Starting DIIS
+  6       -7.4279112770       -0.0025535363        0.0000000000        0.0000000000
+  7       -7.4312358111       -0.0033245340        0.0000000000        0.0000000000
+  8       -7.4312358111       -0.0000000000        0.0000000000        0.0000000000
+ Atomic SCF Converged
+ Final Alpha Eigenvalues:
+    -2.47748    -0.19576     0.03733     0.03733     0.03733
+     0.19670     0.20584     0.20584     0.20584     0.56259
+     0.56259     0.56259     0.56259     0.56259
+ Final Beta  Eigenvalues:
+    -2.46108     0.03219     0.07153     0.07153     0.07153
+     0.23322     0.23322     0.23322     0.23715     0.58862
+     0.58862     0.58862     0.58862     0.58862
+  Element: be   Z=  4   mult=  1
+
+ Basis set overview:
+  Contracted shells  S / P / D / L:     1    0    1    2
+  Primitive shells   S / P / D / L:     6    0    1    4
+  Total shells:      4   Primitives:     27   Contracted BFs:     14
+    nb= 14
+Total contracted shell pairs:        10
+Total significant prim pairs:        84
+Diagonal two-electron integrals:  0 min   0.005 sec
+ Significant / Total shell pairs by type:
+  SS:       1/      1   SP:       0/      0
+  SD:       1/      1   SL:       2/      2
+  PP:       0/      0   PD:       0/      0
+  PL:       0/      0   DD:       1/      1
+  DL:       2/      2   LL:       3/      3
+Significant shell pairs after screening:       10
+Diagonal shell pairs for direct SCF:            4
+ Significant / Total  number of each type of shell pairs:
+  SS:        1/       1   SP:        0/       0
+  SD:        1/       1   SL:        2/       2
+  PP:        0/       0   PD:        0/       0
+  PL:        0/       0   DD:        1/       1
+  DL:        2/       2   LL:        3/       3
+ Based on Schwartz screen values for each shell, the number of integrals has been estimated:
+        9506  vs. a theoretical maximum of         5565
+
+ Type of shell quadruples, Total number, n. based on sig, number screened
+(ss|ss)           0           0           0
+(ss|sd)           1           1           0
+(ss|sl)           2           2           0
+(ss|dd)           1           1           0
+(ss|dl)           2           2           0
+(ss|ll)           3           3           0
+(sd|sd)           0           0           0
+(sd|sl)           2           2           0
+(sd|dd)           1           1           0
+(sd|dd)           2           2           0
+(sd|ll)           3           3           0
+(sl|sl)           1           1           0
+(sl|dd)           2           2           0
+(sl|dl)           4           4           0
+(sl|ll)           6           6           0
+(dd|dd)           0           0           0
+(dd|dl)           2           2           0
+(dd|ll)           3           3           0
+(dl|dl)           1           1           0
+(dl|ll)           6           6           0
+(ll|ll)           3           3           0
+
+ Starting atomic UHF cycles: cycle, etot, deltae, deltapa, deltapb
+  1      -14.3542839843      -14.3542839843        0.0000000000        0.0000000000
+  2      -14.4420458865       -0.0877619022        0.0000000000        0.0000000000
+  3      -14.4977065710       -0.0556606846        0.0000000000        0.0000000000
+  4      -14.5298236448       -0.0321170738        0.0000000000        0.0000000000
+  5      -14.5474238874       -0.0176002426        0.0000000000        0.0000000000
+ Starting DIIS
+  6      -14.5567785389       -0.0093546515        0.0000000000        0.0000000000
+  7      -14.5667639734       -0.0099854345        0.0000000000        0.0000000000
+  8      -14.5667640335       -0.0000000601        0.0000000000        0.0000000000
+  9      -14.5667640335       -0.0000000000        0.0000000000        0.0000000000
+ Atomic SCF Converged
+ Final Alpha Eigenvalues:
+    -4.70689    -0.30130     0.08244     0.08244     0.08244
+     0.43975     0.46493     0.46493     0.46493     1.06936
+     1.06936     1.06936     1.06936     1.06936
+ Final Beta  Eigenvalues:
+    -4.70689    -0.30130     0.08244     0.08244     0.08244
+     0.43975     0.46493     0.46493     0.46493     1.06936
+     1.06936     1.06936     1.06936     1.06936
+  Element: b   Z=  5   mult=  2
+
+ Basis set overview:
+  Contracted shells  S / P / D / L:     1    0    1    2
+  Primitive shells   S / P / D / L:     6    0    1    4
+  Total shells:      4   Primitives:     27   Contracted BFs:     14
+    nb= 14
+Total contracted shell pairs:        10
+Total significant prim pairs:        84
+Diagonal two-electron integrals:  0 min   0.005 sec
+ Significant / Total shell pairs by type:
+  SS:       1/      1   SP:       0/      0
+  SD:       1/      1   SL:       2/      2
+  PP:       0/      0   PD:       0/      0
+  PL:       0/      0   DD:       1/      1
+  DL:       2/      2   LL:       3/      3
+Significant shell pairs after screening:       10
+Diagonal shell pairs for direct SCF:            4
+ Significant / Total  number of each type of shell pairs:
+  SS:        1/       1   SP:        0/       0
+  SD:        1/       1   SL:        2/       2
+  PP:        0/       0   PD:        0/       0
+  PL:        0/       0   DD:        1/       1
+  DL:        2/       2   LL:        3/       3
+ Based on Schwartz screen values for each shell, the number of integrals has been estimated:
+        9506  vs. a theoretical maximum of         5565
+
+ Type of shell quadruples, Total number, n. based on sig, number screened
+(ss|ss)           0           0           0
+(ss|sd)           1           1           0
+(ss|sl)           2           2           0
+(ss|dd)           1           1           0
+(ss|dl)           2           2           0
+(ss|ll)           3           3           0
+(sd|sd)           0           0           0
+(sd|sl)           2           2           0
+(sd|dd)           1           1           0
+(sd|dd)           2           2           0
+(sd|ll)           3           3           0
+(sl|sl)           1           1           0
+(sl|dd)           2           2           0
+(sl|dl)           4           4           0
+(sl|ll)           6           6           0
+(dd|dd)           0           0           0
+(dd|dl)           2           2           0
+(dd|ll)           3           3           0
+(dl|dl)           1           1           0
+(dl|ll)           6           6           0
+(ll|ll)           3           3           0
+
+ Starting atomic UHF cycles: cycle, etot, deltae, deltapa, deltapb
+  1      -23.9615515711      -23.9615515711        0.0000000000        0.0000000000
+  2      -24.2032672341       -0.2417156630        0.0000000000        0.0000000000
+  3      -24.3494872391       -0.1462200050        0.0000000000        0.0000000000
+  4      -24.4305804136       -0.0810931745        0.0000000000        0.0000000000
+  5      -24.4736718316       -0.0430914180        0.0000000000        0.0000000000
+ Starting DIIS
+  6      -24.4960637136       -0.0223918820        0.0000000000        0.0000000000
+  7      -24.5191133330       -0.0230496194        0.0000000000        0.0000000000
+  8      -24.5194534853       -0.0003401523        0.0000000000        0.0000000000
+  9      -24.5186813708        0.0007721145        0.0000000000        0.0000000000
+ 10      -24.5190810100       -0.0003996392        0.0000000000        0.0000000000
+ 11      -24.5193292011       -0.0002481912        0.0000000000        0.0000000000
+ 12      -24.5192777207        0.0000514805        0.0000000000        0.0000000000
+ 13      -24.5192997764       -0.0000220557        0.0000000000        0.0000000000
+ 14      -24.5194820551       -0.0001822786        0.0000000000        0.0000000000
+ 15      -24.5194744364        0.0000076187        0.0000000000        0.0000000000
+ 16      -24.5188474495        0.0006269869        0.0000000000        0.0000000000
+ 17      -24.5191810444       -0.0003335949        0.0000000000        0.0000000000
+ 18      -24.5194663332       -0.0002852888        0.0000000000        0.0000000000
+ 19      -24.5193330298        0.0001333034        0.0000000000        0.0000000000
+ 20      -24.5194432460       -0.0001102162        0.0000000000        0.0000000000
+ 21      -24.5191133174        0.0003299286        0.0000000000        0.0000000000
+ 22      -24.5194697566       -0.0003564392        0.0000000000        0.0000000000
+ 23      -24.5194693262        0.0000004304        0.0000000000        0.0000000000
+ 24      -24.5194701900       -0.0000008638        0.0000000000        0.0000000000
+ 25      -24.5194142776        0.0000559123        0.0000000000        0.0000000000
+ 26      -24.5194763537       -0.0000620761        0.0000000000        0.0000000000
+ 27      -24.5194357472        0.0000406066        0.0000000000        0.0000000000
+ 28      -24.5194562665       -0.0000205194        0.0000000000        0.0000000000
+ 29      -24.5194790661       -0.0000227996        0.0000000000        0.0000000000
+ 30      -24.5194770612        0.0000020048        0.0000000000        0.0000000000
+ 31      -24.5194782079       -0.0000011467        0.0000000000        0.0000000000
+ 32      -24.5194779187        0.0000002892        0.0000000000        0.0000000000
+ 33      -24.5194825639       -0.0000046452        0.0000000000        0.0000000000
+ 34      -24.5194745043        0.0000080596        0.0000000000        0.0000000000
+ 35      -24.5194758516       -0.0000013472        0.0000000000        0.0000000000
+ 36      -24.5194832658       -0.0000074142        0.0000000000        0.0000000000
+ 37      -24.5194791738        0.0000040920        0.0000000000        0.0000000000
+ 38      -24.5194796306       -0.0000004568        0.0000000000        0.0000000000
+ 39      -24.5194745853        0.0000050454        0.0000000000        0.0000000000
+ 40      -24.5194796907       -0.0000051054        0.0000000000        0.0000000000
+ 41      -24.5194740141        0.0000056766        0.0000000000        0.0000000000
+ 42      -24.5194787426       -0.0000047285        0.0000000000        0.0000000000
+ 43      -24.5194799234       -0.0000011807        0.0000000000        0.0000000000
+ 44      -24.5194775167        0.0000024066        0.0000000000        0.0000000000
+ 45      -24.5194801814       -0.0000026646        0.0000000000        0.0000000000
+ 46      -24.5194774886        0.0000026928        0.0000000000        0.0000000000
+ 47      -24.5194837801       -0.0000062915        0.0000000000        0.0000000000
+ 48      -24.5194789024        0.0000048777        0.0000000000        0.0000000000
+ 49      -24.5194839477       -0.0000050453        0.0000000000        0.0000000000
+ 50      -24.5194804911        0.0000034566        0.0000000000        0.0000000000
+ Final Alpha Eigenvalues:
+    -7.68210    -0.53390    -0.30023     0.07428     0.07446
+     0.57945     0.60301     0.63695     0.63700     1.48419
+     1.49168     1.49169     1.51416     1.51416
+ Final Beta  Eigenvalues:
+    -7.66763    -0.43574     0.09622     0.09624     0.13986
+     0.63305     0.65079     0.65081     0.69082     1.52593
+     1.52593     1.56736     1.56738     1.58118
+  Element: c   Z=  6   mult=  3
+
+ Basis set overview:
+  Contracted shells  S / P / D / L:     1    0    1    2
+  Primitive shells   S / P / D / L:     6    0    1    4
+  Total shells:      4   Primitives:     27   Contracted BFs:     14
+    nb= 14
+Total contracted shell pairs:        10
+Total significant prim pairs:        84
+Diagonal two-electron integrals:  0 min   0.011 sec
+ Significant / Total shell pairs by type:
+  SS:       1/      1   SP:       0/      0
+  SD:       1/      1   SL:       2/      2
+  PP:       0/      0   PD:       0/      0
+  PL:       0/      0   DD:       1/      1
+  DL:       2/      2   LL:       3/      3
+Significant shell pairs after screening:       10
+Diagonal shell pairs for direct SCF:            4
+ Significant / Total  number of each type of shell pairs:
+  SS:        1/       1   SP:        0/       0
+  SD:        1/       1   SL:        2/       2
+  PP:        0/       0   PD:        0/       0
+  PL:        0/       0   DD:        1/       1
+  DL:        2/       2   LL:        3/       3
+ Based on Schwartz screen values for each shell, the number of integrals has been estimated:
+        9506  vs. a theoretical maximum of         5565
+
+ Type of shell quadruples, Total number, n. based on sig, number screened
+(ss|ss)           0           0           0
+(ss|sd)           1           1           0
+(ss|sl)           2           2           0
+(ss|dd)           1           1           0
+(ss|dl)           2           2           0
+(ss|ll)           3           3           0
+(sd|sd)           0           0           0
+(sd|sl)           2           2           0
+(sd|dd)           1           1           0
+(sd|dd)           2           2           0
+(sd|ll)           3           3           0
+(sl|sl)           1           1           0
+(sl|dd)           2           2           0
+(sl|dl)           4           4           0
+(sl|ll)           6           6           0
+(dd|dd)           0           0           0
+(dd|dl)           2           2           0
+(dd|ll)           3           3           0
+(dl|dl)           1           1           0
+(dl|ll)           6           6           0
+(ll|ll)           3           3           0
+
+ Starting atomic UHF cycles: cycle, etot, deltae, deltapa, deltapb
+  1      -36.6918296017      -36.6918296017        0.0000000000        0.0000000000
+  2      -37.1433131093       -0.4514835075        0.0000000000        0.0000000000
+  3      -37.3991395546       -0.2558264453        0.0000000000        0.0000000000
+  4      -37.5351989266       -0.1360593720        0.0000000000        0.0000000000
+  5      -37.6054969906       -0.0702980640        0.0000000000        0.0000000000
+ Starting DIIS
+  6      -37.6413141518       -0.0358171613        0.0000000000        0.0000000000
+  7      -37.6778212161       -0.0365070643        0.0000000000        0.0000000000
+  8      -37.6770813604        0.0007398557        0.0000000000        0.0000000000
+  9      -37.6758894041        0.0011919563        0.0000000000        0.0000000000
+ 10      -37.6763633094       -0.0004739053        0.0000000000        0.0000000000
+ 11      -37.6778284528       -0.0014651434        0.0000000000        0.0000000000
+ 12      -37.6772526547        0.0005757981        0.0000000000        0.0000000000
+ 13      -37.6771744481        0.0000782066        0.0000000000        0.0000000000
+ 14      -37.6777885883       -0.0006141401        0.0000000000        0.0000000000
+ 15      -37.6778249518       -0.0000363636        0.0000000000        0.0000000000
+ 16      -37.6778356536       -0.0000107018        0.0000000000        0.0000000000
+ 17      -37.6778350368        0.0000006168        0.0000000000        0.0000000000
+ 18      -37.6778329673        0.0000020695        0.0000000000        0.0000000000
+ 19      -37.6778357319       -0.0000027645        0.0000000000        0.0000000000
+ 20      -37.6778353694        0.0000003625        0.0000000000        0.0000000000
+ 21      -37.6778223616        0.0000130078        0.0000000000        0.0000000000
+ 22      -37.6778346932       -0.0000123316        0.0000000000        0.0000000000
+ 23      -37.6778311210        0.0000035722        0.0000000000        0.0000000000
+ 24      -37.6778347765       -0.0000036554        0.0000000000        0.0000000000
+ 25      -37.6778348973       -0.0000001209        0.0000000000        0.0000000000
+ 26      -37.6778347246        0.0000001728        0.0000000000        0.0000000000
+ 27      -37.6778344366        0.0000002879        0.0000000000        0.0000000000
+ 28      -37.6778342828        0.0000001538        0.0000000000        0.0000000000
+ 29      -37.6778366667       -0.0000023839        0.0000000000        0.0000000000
+ 30      -37.6778354424        0.0000012243        0.0000000000        0.0000000000
+ 31      -37.6778360271       -0.0000005848        0.0000000000        0.0000000000
+ 32      -37.6778357992        0.0000002279        0.0000000000        0.0000000000
+ 33      -37.6778358187       -0.0000000195        0.0000000000        0.0000000000
+ 34      -37.6778358664       -0.0000000477        0.0000000000        0.0000000000
+ 35      -37.6778361124       -0.0000002460        0.0000000000        0.0000000000
+ 36      -37.6778358359        0.0000002765        0.0000000000        0.0000000000
+ 37      -37.6778354062        0.0000004297        0.0000000000        0.0000000000
+ 38      -37.6778358048       -0.0000003986        0.0000000000        0.0000000000
+ 39      -37.6778356720        0.0000001328        0.0000000000        0.0000000000
+ 40      -37.6778357699       -0.0000000979        0.0000000000        0.0000000000
+ 41      -37.6778357655        0.0000000044        0.0000000000        0.0000000000
+ 42      -37.6778357555        0.0000000099        0.0000000000        0.0000000000
+ 43      -37.6778356356        0.0000001199        0.0000000000        0.0000000000
+ 44      -37.6778360863       -0.0000004507        0.0000000000        0.0000000000
+ 45      -37.6778362318       -0.0000001455        0.0000000000        0.0000000000
+ 46      -37.6778357531        0.0000004787        0.0000000000        0.0000000000
+ 47      -37.6778360892       -0.0000003361        0.0000000000        0.0000000000
+ 48      -37.6778358714        0.0000002178        0.0000000000        0.0000000000
+ 49      -37.6778358688        0.0000000026        0.0000000000        0.0000000000
+ 50      -37.6778359112       -0.0000000424        0.0000000000        0.0000000000
+ Final Alpha Eigenvalues:
+   -11.33808    -0.81908    -0.42672    -0.42666     0.04960
+     0.70800     0.70803     0.76079     0.78483     1.90358
+     1.90358     1.93260     1.93260     1.94227
+ Final Beta  Eigenvalues:
+   -11.29337    -0.57494     0.10259     0.15499     0.15499
+     0.81975     0.83447     0.86895     0.86896     2.02426
+     2.04115     2.04115     2.09181     2.09181
+  Element: n   Z=  7   mult=  4
+
+ Basis set overview:
+  Contracted shells  S / P / D / L:     1    0    1    2
+  Primitive shells   S / P / D / L:     6    0    1    4
+  Total shells:      4   Primitives:     27   Contracted BFs:     14
+    nb= 14
+Total contracted shell pairs:        10
+Total significant prim pairs:        84
+Diagonal two-electron integrals:  0 min   0.012 sec
+ Significant / Total shell pairs by type:
+  SS:       1/      1   SP:       0/      0
+  SD:       1/      1   SL:       2/      2
+  PP:       0/      0   PD:       0/      0
+  PL:       0/      0   DD:       1/      1
+  DL:       2/      2   LL:       3/      3
+Significant shell pairs after screening:       10
+Diagonal shell pairs for direct SCF:            4
+ Significant / Total  number of each type of shell pairs:
+  SS:        1/       1   SP:        0/       0
+  SD:        1/       1   SL:        2/       2
+  PP:        0/       0   PD:        0/       0
+  PL:        0/       0   DD:        1/       1
+  DL:        2/       2   LL:        3/       3
+ Based on Schwartz screen values for each shell, the number of integrals has been estimated:
+        9506  vs. a theoretical maximum of         5565
+
+ Type of shell quadruples, Total number, n. based on sig, number screened
+(ss|ss)           0           0           0
+(ss|sd)           1           1           0
+(ss|sl)           2           2           0
+(ss|dd)           1           1           0
+(ss|dl)           2           2           0
+(ss|ll)           3           3           0
+(sd|sd)           0           0           0
+(sd|sl)           2           2           0
+(sd|dd)           1           1           0
+(sd|dd)           2           2           0
+(sd|ll)           3           3           0
+(sl|sl)           1           1           0
+(sl|dd)           2           2           0
+(sl|dl)           4           4           0
+(sl|ll)           6           6           0
+(dd|dd)           0           0           0
+(dd|dl)           2           2           0
+(dd|ll)           3           3           0
+(dl|dl)           1           1           0
+(dl|ll)           6           6           0
+(ll|ll)           3           3           0
+
+ Starting atomic UHF cycles: cycle, etot, deltae, deltapa, deltapb
+  1      -52.8034354329      -52.8034354329        0.0000000000        0.0000000000
+  2      -53.5604600557       -0.7570246227        0.0000000000        0.0000000000
+  3      -53.9631653035       -0.4027052478        0.0000000000        0.0000000000
+  4      -54.1713292165       -0.2081639131        0.0000000000        0.0000000000
+  5      -54.2773340383       -0.1060048217        0.0000000000        0.0000000000
+ Starting DIIS
+  6      -54.3308984386       -0.0535644004        0.0000000000        0.0000000000
+  7      -54.3850076460       -0.0541092074        0.0000000000        0.0000000000
+  8      -54.3850077059       -0.0000000598        0.0000000000        0.0000000000
+  9      -54.3850077119       -0.0000000061        0.0000000000        0.0000000000
+ 10      -54.3850077120       -0.0000000001        0.0000000000        0.0000000000
+ Atomic SCF Converged
+ Final Alpha Eigenvalues:
+   -15.67659    -1.15873    -0.56741    -0.56741    -0.56741
+     0.84490     0.84490     0.84490     0.92616     1.90704
+     1.90704     1.90704     1.90704     1.90704
+ Final Beta  Eigenvalues:
+   -15.58575    -0.72569     0.16202     0.16202     0.16202
+     1.05709     1.05912     1.05912     1.05912     2.11913
+     2.11913     2.11913     2.11913     2.11913
+  Element: o   Z=  8   mult=  3
+
+ Basis set overview:
+  Contracted shells  S / P / D / L:     1    0    1    2
+  Primitive shells   S / P / D / L:     6    0    1    4
+  Total shells:      4   Primitives:     27   Contracted BFs:     14
+    nb= 14
+Total contracted shell pairs:        10
+Total significant prim pairs:        84
+Diagonal two-electron integrals:  0 min   0.005 sec
+ Significant / Total shell pairs by type:
+  SS:       1/      1   SP:       0/      0
+  SD:       1/      1   SL:       2/      2
+  PP:       0/      0   PD:       0/      0
+  PL:       0/      0   DD:       1/      1
+  DL:       2/      2   LL:       3/      3
+Significant shell pairs after screening:       10
+Diagonal shell pairs for direct SCF:            4
+ Significant / Total  number of each type of shell pairs:
+  SS:        1/       1   SP:        0/       0
+  SD:        1/       1   SL:        2/       2
+  PP:        0/       0   PD:        0/       0
+  PL:        0/       0   DD:        1/       1
+  DL:        2/       2   LL:        3/       3
+ Based on Schwartz screen values for each shell, the number of integrals has been estimated:
+        9506  vs. a theoretical maximum of         5565
+
+ Type of shell quadruples, Total number, n. based on sig, number screened
+(ss|ss)           0           0           0
+(ss|sd)           1           1           0
+(ss|sl)           2           2           0
+(ss|dd)           1           1           0
+(ss|dl)           2           2           0
+(ss|ll)           3           3           0
+(sd|sd)           0           0           0
+(sd|sl)           2           2           0
+(sd|dd)           1           1           0
+(sd|dd)           2           2           0
+(sd|ll)           3           3           0
+(sl|sl)           1           1           0
+(sl|dd)           2           2           0
+(sl|dl)           4           4           0
+(sl|ll)           6           6           0
+(dd|dd)           0           0           0
+(dd|dl)           2           2           0
+(dd|ll)           3           3           0
+(dl|dl)           1           1           0
+(dl|ll)           6           6           0
+(ll|ll)           3           3           0
+
+ Starting atomic UHF cycles: cycle, etot, deltae, deltapa, deltapb
+  1      -72.2681088420      -72.2681088420        0.0000000000        0.0000000000
+  2      -73.5170366903       -1.2489278483        0.0000000000        0.0000000000
+  3      -74.1402117461       -0.6231750558        0.0000000000        0.0000000000
+  4      -74.4573602639       -0.3171485178        0.0000000000        0.0000000000
+  5      -74.6179747300       -0.1606144661        0.0000000000        0.0000000000
+ Starting DIIS
+  6      -74.6988934729       -0.0809187429        0.0000000000        0.0000000000
+  7      -74.7612062642       -0.0623127913        0.0000000000        0.0000000000
+  8      -74.7558223223        0.0053839420        0.0000000000        0.0000000000
+  9      -74.7695726186       -0.0137502963        0.0000000000        0.0000000000
+ 10      -74.7734067002       -0.0038340816        0.0000000000        0.0000000000
+ 11      -74.7798864420       -0.0064797417        0.0000000000        0.0000000000
+ 12      -74.7802786090       -0.0003921671        0.0000000000        0.0000000000
+ 13      -74.7802949900       -0.0000163810        0.0000000000        0.0000000000
+ 14      -74.7803087316       -0.0000137416        0.0000000000        0.0000000000
+ 15      -74.7803076836        0.0000010480        0.0000000000        0.0000000000
+ 16      -74.7803069438        0.0000007398        0.0000000000        0.0000000000
+ 17      -74.7803073289       -0.0000003852        0.0000000000        0.0000000000
+ 18      -74.7803067790        0.0000005499        0.0000000000        0.0000000000
+ 19      -74.7803065911        0.0000001879        0.0000000000        0.0000000000
+ 20      -74.7803065874        0.0000000037        0.0000000000        0.0000000000
+ 21      -74.7803066114       -0.0000000240        0.0000000000        0.0000000000
+ 22      -74.7803067100       -0.0000000986        0.0000000000        0.0000000000
+ 23      -74.7803066957        0.0000000143        0.0000000000        0.0000000000
+ 24      -74.7803065409        0.0000001548        0.0000000000        0.0000000000
+ 25      -74.7803072895       -0.0000007487        0.0000000000        0.0000000000
+ 26      -74.7803067379        0.0000005517        0.0000000000        0.0000000000
+ 27      -74.7803066731        0.0000000648        0.0000000000        0.0000000000
+ 28      -74.7803074120       -0.0000007390        0.0000000000        0.0000000000
+ 29      -74.7803065034        0.0000009086        0.0000000000        0.0000000000
+ 30      -74.7803063051        0.0000001983        0.0000000000        0.0000000000
+ 31      -74.7803063507       -0.0000000455        0.0000000000        0.0000000000
+ 32      -74.7803067298       -0.0000003792        0.0000000000        0.0000000000
+ 33      -74.7803068842       -0.0000001543        0.0000000000        0.0000000000
+ 34      -74.7803069909       -0.0000001068        0.0000000000        0.0000000000
+ 35      -74.7803070597       -0.0000000688        0.0000000000        0.0000000000
+ 36      -74.7803074937       -0.0000004340        0.0000000000        0.0000000000
+ 37      -74.7803065399        0.0000009538        0.0000000000        0.0000000000
+ 38      -74.7803065648       -0.0000000248        0.0000000000        0.0000000000
+ 39      -74.7803065975       -0.0000000328        0.0000000000        0.0000000000
+ 40      -74.7803066484       -0.0000000508        0.0000000000        0.0000000000
+ 41      -74.7803067421       -0.0000000937        0.0000000000        0.0000000000
+ 42      -74.7803066883        0.0000000538        0.0000000000        0.0000000000
+ 43      -74.7803070066       -0.0000003183        0.0000000000        0.0000000000
+ 44      -74.7803068094        0.0000001973        0.0000000000        0.0000000000
+ 45      -74.7803069234       -0.0000001141        0.0000000000        0.0000000000
+ 46      -74.7803081533       -0.0000012298        0.0000000000        0.0000000000
+ 47      -74.7803048560        0.0000032973        0.0000000000        0.0000000000
+ 48      -74.7803072861       -0.0000024301        0.0000000000        0.0000000000
+ 49      -74.7803065346        0.0000007514        0.0000000000        0.0000000000
+ 50      -74.7803077365       -0.0000012019        0.0000000000        0.0000000000
+ Final Alpha Eigenvalues:
+   -20.71302    -1.40822    -0.69860    -0.69848    -0.61203
+     1.03605     1.03613     1.09298     1.15658     1.94460
+     1.94460     1.99744     1.99745     2.01506
+ Final Beta  Eigenvalues:
+   -20.63317    -1.06925    -0.50902     0.12483     0.12485
+     1.14237     1.25569     1.25630     1.25631     2.09562
+     2.10542     2.10542     2.13482     2.13482
+  Element: f   Z=  9   mult=  2
+
+ Basis set overview:
+  Contracted shells  S / P / D / L:     1    0    1    2
+  Primitive shells   S / P / D / L:     6    0    1    4
+  Total shells:      4   Primitives:     27   Contracted BFs:     14
+    nb= 14
+Total contracted shell pairs:        10
+Total significant prim pairs:        84
+Diagonal two-electron integrals:  0 min   0.011 sec
+ Significant / Total shell pairs by type:
+  SS:       1/      1   SP:       0/      0
+  SD:       1/      1   SL:       2/      2
+  PP:       0/      0   PD:       0/      0
+  PL:       0/      0   DD:       1/      1
+  DL:       2/      2   LL:       3/      3
+Significant shell pairs after screening:       10
+Diagonal shell pairs for direct SCF:            4
+ Significant / Total  number of each type of shell pairs:
+  SS:        1/       1   SP:        0/       0
+  SD:        1/       1   SL:        2/       2
+  PP:        0/       0   PD:        0/       0
+  PL:        0/       0   DD:        1/       1
+  DL:        2/       2   LL:        3/       3
+ Based on Schwartz screen values for each shell, the number of integrals has been estimated:
+        9506  vs. a theoretical maximum of         5565
+
+ Type of shell quadruples, Total number, n. based on sig, number screened
+(ss|ss)           0           0           0
+(ss|sd)           1           1           0
+(ss|sl)           2           2           0
+(ss|dd)           1           1           0
+(ss|dl)           2           2           0
+(ss|ll)           3           3           0
+(sd|sd)           0           0           0
+(sd|sl)           2           2           0
+(sd|dd)           1           1           0
+(sd|dd)           2           2           0
+(sd|ll)           3           3           0
+(sl|sl)           1           1           0
+(sl|dd)           2           2           0
+(sl|dl)           4           4           0
+(sl|ll)           6           6           0
+(dd|dd)           0           0           0
+(dd|dl)           2           2           0
+(dd|ll)           3           3           0
+(dl|dl)           1           1           0
+(dl|ll)           6           6           0
+(ll|ll)           3           3           0
+
+ Starting atomic UHF cycles: cycle, etot, deltae, deltapa, deltapb
+  1      -95.3128434772      -95.3128434772        0.0000000000        0.0000000000
+  2      -97.3670676693       -2.0542241921        0.0000000000        0.0000000000
+  3      -98.3516791051       -0.9846114358        0.0000000000        0.0000000000
+  4      -98.8517050967       -0.5000259916        0.0000000000        0.0000000000
+  5      -99.1049637688       -0.2532586722        0.0000000000        0.0000000000
+ Starting DIIS
+  6      -99.2325480768       -0.1275843080        0.0000000000        0.0000000000
+  7      -99.3016695704       -0.0691214936        0.0000000000        0.0000000000
+  8      -99.3040262660       -0.0023566955        0.0000000000        0.0000000000
+  9      -99.2536623939        0.0503638721        0.0000000000        0.0000000000
+ 10      -99.2546955681       -0.0010331742        0.0000000000        0.0000000000
+ 11      -99.3603700568       -0.1056744887        0.0000000000        0.0000000000
+ 12      -99.3607976892       -0.0004276324        0.0000000000        0.0000000000
+ 13      -99.3593661798        0.0014315094        0.0000000000        0.0000000000
+ 14      -99.3608592088       -0.0014930290        0.0000000000        0.0000000000
+ 15      -99.3608592189       -0.0000000101        0.0000000000        0.0000000000
+ 16      -99.3608592107        0.0000000083        0.0000000000        0.0000000000
+ 17      -99.3608592128       -0.0000000021        0.0000000000        0.0000000000
+ 18      -99.3608592131       -0.0000000004        0.0000000000        0.0000000000
+ Atomic SCF Converged
+ Final Alpha Eigenvalues:
+   -26.39744    -1.65451    -0.82005    -0.71946    -0.71946
+     1.36459     1.43138     1.43138     1.56588     2.03957
+     2.05669     2.05669     2.10805     2.10805
+ Final Beta  Eigenvalues:
+   -26.34877    -1.46205    -0.66274    -0.66274     0.08676
+     1.45770     1.45770     1.58646     1.62311     2.11797
+     2.11797     2.14369     2.14369     2.15227
+  Element: ne   Z= 10   mult=  1
+
+ Basis set overview:
+  Contracted shells  S / P / D / L:     1    0    1    2
+  Primitive shells   S / P / D / L:     6    0    1    4
+  Total shells:      4   Primitives:     27   Contracted BFs:     14
+    nb= 14
+Total contracted shell pairs:        10
+Total significant prim pairs:        84
+Diagonal two-electron integrals:  0 min   0.007 sec
+ Significant / Total shell pairs by type:
+  SS:       1/      1   SP:       0/      0
+  SD:       1/      1   SL:       2/      2
+  PP:       0/      0   PD:       0/      0
+  PL:       0/      0   DD:       1/      1
+  DL:       2/      2   LL:       3/      3
+Significant shell pairs after screening:       10
+Diagonal shell pairs for direct SCF:            4
+ Significant / Total  number of each type of shell pairs:
+  SS:        1/       1   SP:        0/       0
+  SD:        1/       1   SL:        2/       2
+  PP:        0/       0   PD:        0/       0
+  PL:        0/       0   DD:        1/       1
+  DL:        2/       2   LL:        3/       3
+ Based on Schwartz screen values for each shell, the number of integrals has been estimated:
+        9506  vs. a theoretical maximum of         5565
+
+ Type of shell quadruples, Total number, n. based on sig, number screened
+(ss|ss)           0           0           0
+(ss|sd)           1           1           0
+(ss|sl)           2           2           0
+(ss|dd)           1           1           0
+(ss|dl)           2           2           0
+(ss|ll)           3           3           0
+(sd|sd)           0           0           0
+(sd|sl)           2           2           0
+(sd|dd)           1           1           0
+(sd|dd)           2           2           0
+(sd|ll)           3           3           0
+(sl|sl)           1           1           0
+(sl|dd)           2           2           0
+(sl|dl)           4           4           0
+(sl|ll)           6           6           0
+(dd|dd)           0           0           0
+(dd|dl)           2           2           0
+(dd|ll)           3           3           0
+(dl|dl)           1           1           0
+(dl|ll)           6           6           0
+(ll|ll)           3           3           0
+
+ Starting atomic UHF cycles: cycle, etot, deltae, deltapa, deltapb
+  1     -122.6553025484     -122.6553025484        0.0000000000        0.0000000000
+  2     -125.6237527160       -2.9684501677        0.0000000000        0.0000000000
+  3     -127.0287446320       -1.4049919160        0.0000000000        0.0000000000
+  4     -127.7445444600       -0.7157998280        0.0000000000        0.0000000000
+  5     -128.1073486351       -0.3628041751        0.0000000000        0.0000000000
+ Starting DIIS
+  6     -128.2901141570       -0.1827655219        0.0000000000        0.0000000000
+  7     -128.4719574822       -0.1818433252        0.0000000000        0.0000000000
+  8     -128.4738444486       -0.0018869664        0.0000000000        0.0000000000
+  9     -128.4738767393       -0.0000322908        0.0000000000        0.0000000000
+ 10     -128.4738768539       -0.0000001145        0.0000000000        0.0000000000
+ 11     -128.4738768539       -0.0000000000        0.0000000000        0.0000000000
+ Atomic SCF Converged
+ Final Alpha Eigenvalues:
+   -32.75937    -1.91082    -0.83077    -0.83077    -0.83077
+     1.75580     1.75580     1.75580     1.97030     2.16529
+     2.16529     2.16529     2.16529     2.16529
+ Final Beta  Eigenvalues:
+   -32.75937    -1.91082    -0.83077    -0.83077    -0.83077
+     1.75580     1.75580     1.75580     1.97030     2.16529
+     2.16529     2.16529     2.16529     2.16529
+
+GENCONFIG complete.
+Total wall time:  0 min   0.082 sec

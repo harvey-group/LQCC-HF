@@ -1,0 +1,16 @@
+6
+methanol def2-SVP: DFDERIVCHECK (derivative DF integrals against finite differences)
+DFDERIVCHECK Y
+USEDENSITYSUPGUESS Y
+ECONVTHR           1.d-9
+PCONVTHR           1.d-7
+INTTHRESH          1.d-12
+PRINT              2
+NCORE              0
+GEOMETRY
+ C      0.000000    0.000000    0.000000
+ O      1.427000    0.000000    0.000000
+ H      1.736700    0.904500    0.000000
+ H     -0.364800   -1.030300    0.000000
+ H     -0.364800    0.515100    0.892300
+ H     -0.364800    0.515100   -0.892300

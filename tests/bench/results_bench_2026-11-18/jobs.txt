@@ -1,0 +1,7 @@
+# stem input basis threads  -- direct Fock-build anatomy, benchmark mode with dD tiers (table 3), 4 threads
+# BENCHREPEAT 3 where a rebuild takes well under a minute, 1 for the largest jobs
+camphor_def2svp_bench      camphor_bench.inp       DEF2SVP.dat  4
+cholesterol_def2svp_bench  cholesterol_bench.inp   DEF2SVP.dat  4
+valinomycin_631G_bench     valinomycin_bench.inp   631G.dat     4
+valinomycin_def2svp_bench  valinomycin_bench1.inp  DEF2SVP.dat  4
+cholesterol_6311Gdp_bench  cholesterol_bench1.inp  6311Gdp.dat  4

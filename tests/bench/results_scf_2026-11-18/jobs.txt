@@ -1,0 +1,24 @@
+# stem input basis threads [aux]  -- whole-SCF, def2-SVP (tables 2 and 4); valinomycin direct only (in-core and DF do not fit in 16 GB)
+isopropanol_incore_4t isopropanol_incore.inp DEF2SVP.dat 4
+anisole_incore_4t anisole_incore.inp DEF2SVP.dat 4
+camphor_incore_4t camphor_incore.inp DEF2SVP.dat 4
+isopropanol_df_4t isopropanol_df.inp DEF2SVP.dat 4 DEF2UJKFIT.dat
+anisole_df_4t anisole_df.inp DEF2SVP.dat 4 DEF2UJKFIT.dat
+camphor_df_4t camphor_df.inp DEF2SVP.dat 4 DEF2UJKFIT.dat
+cholesterol_df_4t cholesterol_df.inp DEF2SVP.dat 4 DEF2UJKFIT.dat
+isopropanol_direct_4t isopropanol_direct.inp DEF2SVP.dat 4
+anisole_direct_4t anisole_direct.inp DEF2SVP.dat 4
+camphor_direct_4t camphor_direct.inp DEF2SVP.dat 4
+cholesterol_direct_4t cholesterol_direct.inp DEF2SVP.dat 4
+isopropanol_incore_1t isopropanol_incore.inp DEF2SVP.dat 1
+anisole_incore_1t anisole_incore.inp DEF2SVP.dat 1
+camphor_incore_1t camphor_incore.inp DEF2SVP.dat 1
+isopropanol_df_1t isopropanol_df.inp DEF2SVP.dat 1 DEF2UJKFIT.dat
+anisole_df_1t anisole_df.inp DEF2SVP.dat 1 DEF2UJKFIT.dat
+camphor_df_1t camphor_df.inp DEF2SVP.dat 1 DEF2UJKFIT.dat
+cholesterol_df_1t cholesterol_df.inp DEF2SVP.dat 1 DEF2UJKFIT.dat
+isopropanol_direct_1t isopropanol_direct.inp DEF2SVP.dat 1
+anisole_direct_1t anisole_direct.inp DEF2SVP.dat 1
+camphor_direct_1t camphor_direct.inp DEF2SVP.dat 1
+cholesterol_direct_1t cholesterol_direct.inp DEF2SVP.dat 1
+valinomycin_direct_4t valinomycin_direct.inp DEF2SVP.dat 4

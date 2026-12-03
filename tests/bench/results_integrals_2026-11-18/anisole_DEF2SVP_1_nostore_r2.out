@@ -1,0 +1,95 @@
+ Atom labels, nuclear charge, coordinates (Angstrom):
+ c   6.0    4.915300    0.819900    2.964400
+ o   8.0    3.972800    1.562800    3.719200
+ c   6.0    2.963000    2.195500    3.049800
+ c   6.0    2.063700    2.915200    3.851000
+ c   6.0    2.786900    2.163600    1.661500
+ c   6.0    1.001300    3.594400    3.266200
+ c   6.0    1.712500    2.852500    1.088600
+ c   6.0    0.817000    3.568400    1.879100
+ h   1.0    5.457400    1.457400    2.253100
+ h   1.0    5.621100    0.407700    3.688200
+ h   1.0    4.437200   -0.003000    2.416300
+ h   1.0    2.221600    2.924700    4.925100
+ h   1.0    3.470300    1.613400    1.024500
+ h   1.0    0.311200    4.148600    3.897200
+ h   1.0    1.583300    2.822700    0.009600
+ h   1.0   -0.014100    4.100200    1.425000
+
+  Direct SCF:             F
+  Density fitting:        F
+  DF-MP2:                 F
+  CIS (singlets):         F
+  UHF:                    F
+  Integral check:         F
+  Integral timing only:   T
+  DF integral check:      F
+  Generate atom configs:  F
+  Density superposition:  T
+  Level shift:            F
+  Molecular charge:          0
+  Spin multiplicity:         1
+  Occupied orbitals:        29
+  Print level:               2
+  Frozen-core orbitals:      0
+  Energy conv. threshold:   1.00E-09
+  DIIS error conv. thresh:  1.00E-07
+  Maximum SCF cycles:       50
+  Integral threshold:       1.00E-12
+  Prim pair threshold:      1.00E-16
+
+Nuclear repulsion energy (Eh):      345.192231415
+Occupied orbitals / electrons:      29    58
+Preamble (input, basis set setup):  0 min   0.000 sec
+
+ Basis set overview:
+  Contracted shells  S / P / D / L:    40   24    8    0
+  Primitive shells   S / P / D / L:    88   40    8    0
+  Total shells:     72   Primitives:    248   Contracted BFs:    152
+Basis set spread:  0 min   0.000 sec
+Total contracted shell pairs:      2628
+Total significant prim pairs:      6839
+Shell pair precomputation:  0 min   0.004 sec
+One-electron integrals:  0 min   0.002 sec
+ INTEGRALTIMING: the packed store would need       0.504 GiB (not allocated)
+Shell-pair cutoff: Q_ab * Q_max >= intthresh, Q_max = 2.186E+00, i.e. max|(ab|ab)| >= 2.094E-25
+Diagonal two-electron integrals:  0 min   0.004 sec
+ Significant / Total shell pairs by type:
+  SS:     771/    820   SP:     903/    960
+  SD:     303/    320   SL:       0/      0
+  PP:     283/    300   PD:     179/    192
+  PL:       0/      0   DD:      35/     36
+  DL:       0/      0   LL:       0/      0
+Significant shell pairs after screening:     2474
+ Significant / Total  number of each type of shell pairs:
+  SS:      771/     771   SP:      903/     903
+  SD:      303/     303   SL:        0/       0
+  PP:      283/     283   PD:      179/     179
+  PL:        0/       0   DD:       35/      35
+  DL:        0/       0   LL:        0/       0
+
+ Type of shell quadruples, Total number, n. based on sig, number screened
+(ss|ss)      296835      296835       14559
+(ss|sp)      696213      696213       39243
+(ss|sd)      233613      233613       13700
+(ss|pp)      218193      218193       13753
+(ss|pd)      138009      138009        7431
+(ss|dd)       26985       26985        1898
+(sp|sp)      407253      407253       25871
+(sp|sd)      273609      273609       17906
+(sp|pp)      255549      255549       17899
+(sp|pd)      161637      161637        9706
+(sp|dd)       31605       31605        2381
+(sd|sd)       45753       45753        2986
+(sd|pp)       85749       85749        6161
+(sd|pd)       54237       54237        3528
+(sd|dd)       10605       10605         878
+(pp|pp)       39903       39903        2948
+(pp|pd)       50657       50657        3311
+(pp|dd)        9905        9905         787
+(pp|dl)           0           0           0
+(pd|pd)       15931       15931         875
+(pd|dd)        6265        6265         445
+(dd|dd)         595         595          47
+Two-electron integrals (in-core, not stored):  0 min   1.102 sec
+Total wall time:  0 min   1.112 sec

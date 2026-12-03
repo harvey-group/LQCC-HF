@@ -1,0 +1,11 @@
+1
+oxygen atom
+USEDENSITYSUPGUESS N
+DIRECTSCF          N
+UHF                Y
+CHARGE             0
+MULT               3
+LEVELSHIFT       0.3
+PRINT              3
+GEOMETRY
+ O   0. 0. 0.

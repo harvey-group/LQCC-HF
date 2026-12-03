@@ -1,0 +1,105 @@
+ Atom labels, nuclear charge, coordinates (Angstrom):
+ c   6.0    0.613600    1.190000    1.992700
+ c   6.0    2.069600    1.648200    2.100700
+ c   6.0    2.942000    1.091000    0.982200
+ o   8.0    2.169000    3.073200    2.013000
+ h   1.0    0.184400    1.514600    1.038100
+ h   1.0    0.534200    0.098400    2.058200
+ h   1.0    0.005400    1.614800    2.802200
+ h   1.0    2.477500    1.307700    3.068300
+ h   1.0    2.962200   -0.003800    1.012500
+ h   1.0    2.554600    1.406900    0.006900
+ h   1.0    3.966800    1.462700    1.079300
+ h   1.0    1.615100    3.448900    2.715000
+
+  Direct SCF:             T
+  Density fitting:        F
+  DF-MP2:                 F
+  CIS (singlets):         F
+  UHF:                    F
+  Integral check:         F
+  Integral timing only:   F
+  DF integral check:      F
+  Generate atom configs:  F
+  Density superposition:  T
+  Level shift:            F
+  Molecular charge:          0
+  Spin multiplicity:         1
+  Occupied orbitals:        17
+  Print level:               2
+  Frozen-core orbitals:      0
+  Energy conv. threshold:   1.00E-09
+  DIIS error conv. thresh:  1.00E-07
+  Maximum SCF cycles:       50
+  Integral threshold:       1.00E-12
+  Prim pair threshold:      1.00E-16
+
+Nuclear repulsion energy (Eh):      134.402569078
+Occupied orbitals / electrons:      17    34
+Preamble (input, basis set setup):  0 min   0.000 sec
+
+ Basis set overview:
+  Contracted shells  S / P / D / L:    28   16    4    0
+  Primitive shells   S / P / D / L:    60   24    4    0
+  Total shells:     48   Primitives:    152   Contracted BFs:     96
+Basis set spread:  0 min   0.000 sec
+Total contracted shell pairs:      1176
+Total significant prim pairs:      3364
+Shell pair precomputation:  0 min   0.004 sec
+One-electron integrals:  0 min   0.001 sec
+Shell-pair cutoff: Q_ab * Q_max >= intthresh, Q_max = 2.186E+00, i.e. max|(ab|ab)| >= 2.094E-25
+Diagonal two-electron integrals:  0 min   0.001 sec
+ Significant / Total shell pairs by type:
+  SS:     403/    406   SP:     448/    448
+  SD:     112/    112   SL:       0/      0
+  PP:     136/    136   PD:      64/     64
+  PL:       0/      0   DD:      10/     10
+  DL:       0/      0   LL:       0/      0
+Significant shell pairs after screening:     1173
+Diagonal two-electron integrals:  0 min   0.000 sec
+ Built a guess density matrix by superimposing atom densities.
+ 
+ OpenMP threads for the Fock build:   4
+ Starting HF cycles: cycle, etot, deltae, deltap, max|FPS-SPF|, tfock, tlinalg, nDIIS
+Total number of shell quadruples:         688551
+  1     -193.8548489203     -328.2574179984        0.0000000000        0.8647949366       0.016       0.001   1
+  2     -192.9189739335        0.9358749867        0.4099780737        0.0989966343       0.067       0.001   2
+  3     -192.9707838696       -0.0518099360        0.1085550596        0.0556137995       0.066       0.001   3
+  4     -192.9769157882       -0.0061319187        0.0525097309        0.0191976916       0.065       0.001   4
+  5     -192.9778503375       -0.0009345493        0.0136790268        0.0034757651       0.064       0.001   5
+  6     -192.9778781847       -0.0000278473        0.0022337236        0.0004223904       0.062       0.001   6
+  7     -192.9778800445       -0.0000018597        0.0007391459        0.0001811469       0.060       0.001   6
+  8     -192.9778802011       -0.0000001567        0.0002264892        0.0000399371       0.059       0.001   6
+  9     -192.9778802112       -0.0000000100        0.0000410025        0.0000107206       0.056       0.001   6
+ 10     -192.9778802119       -0.0000000007        0.0000111190        0.0000024998       0.061       0.001   6
+ 11     -192.9778802119       -0.0000000000        0.0000029818        0.0000006382       0.054       0.001   6
+ 12     -192.9778802119        0.0000000000        0.0000007673        0.0000002652       0.049       0.001   6
+ 13     -192.9778802119       -0.0000000000        0.0000002528        0.0000001599       0.044       0.001   6
+ 14     -192.9778802118        0.0000000000        0.0000001402        0.0000000216       0.040       0.001   6
+ SCF Converged
+Total Fock/Linalg time (s):       0.763       0.011
+SCF loop total:  0 min   0.776 sec
+ Final Eigenvalues:
+   -20.54164   -11.27998   -11.22509   -11.21714    -1.33183
+    -1.02883    -0.92855    -0.78934    -0.69085    -0.62540
+    -0.60284    -0.54556    -0.53287    -0.52657    -0.51013
+    -0.47207    -0.43463     0.16629     0.21387     0.22682
+     0.24158     0.24779     0.26684     0.29204     0.30376
+     0.37399     0.40064     0.42429     0.57263     0.60325
+     0.66693     0.67319     0.73576     0.78318     0.80575
+     0.84247     0.86203     0.87587     0.89357     0.91151
+     0.92158     0.92596     0.94025     0.95121     0.96009
+     0.96917     1.11311     1.20254     1.28805     1.32574
+     1.36542     1.45159     1.54346     1.58394     1.63814
+     1.68996     1.77196     1.80572     1.81384     1.84169
+     1.91724     1.98909     2.02149     2.05214     2.07409
+     2.08691     2.10933     2.13001     2.16800     2.18762
+     2.19953     2.26368     2.30754     2.41454     2.44951
+     2.50717     2.54855     2.59496     2.69271     2.72385
+     2.81688     2.83085     2.90695     2.92002     3.05500
+     3.16103     3.21707     3.25138     3.27086     3.32627
+     3.34072     3.39427     3.46810     3.53858     3.75641
+     4.18562
+Direct RHF:  0 min   0.000 sec
+ Orbitals written in Molden format to isopropanol_direct_4t_r3.molden
+Total wall time:  0 min   0.782 sec

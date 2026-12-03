@@ -1,0 +1,104 @@
+ Atom labels, nuclear charge, coordinates (Angstrom):
+ o   8.0    0.000000    0.000000    0.000000
+
+  Direct SCF:             F
+  UHF:                    T
+  Integral check:         F
+  Density superposition:  F
+  Level shift:            T
+  Level shift value:        0.3000
+  Molecular charge:          0
+  Spin multiplicity:         3
+  Alpha electrons:           5
+  Beta electrons:            3
+  Print level:               2
+  Core orbitals:             0
+  Energy conv. threshold:   1.00E-09
+  Density conv. threshold:  1.00E-06
+  Integral threshold:       1.00E-11
+  Shell threshold:          1.00E-11
+  Prim pair threshold:      1.00E-14
+
+Nuclear repulsion energy (Eh):       0.0000000
+Alpha / beta occupied orbitals:      5     3
+
+ Basis set overview:
+  Contracted shells  S / P / D / L:     1    0    1    2
+  Primitive shells   S / P / D / L:     6    0    1    4
+  Total shells:      4   Primitives:     27   Contracted BFs:     14
+Preamble (input, basis set setup):  0 min   0.001 sec
+Total contracted shell pairs:        10
+Total significant prim pairs:        84
+Shell pair precomputation:  0 min   0.003 sec
+One-electron integrals:  0 min   0.000 sec
+Diagonal two-electron integrals:  0 min   0.000 sec
+ Significant / Total shell pairs by type:
+  SS:       1/      1   SP:       0/      0
+  SD:       1/      1   SL:       2/      2
+  PP:       0/      0   PD:       0/      0
+  PL:       0/      0   DD:       1/      1
+  DL:       2/      2   LL:       3/      3
+Significant shell pairs after screening:       10
+Diagonal shell pairs for direct SCF:            4
+ Significant / Total  number of each type of shell pairs:
+  SS:        1/       1   SP:        0/       0
+  SD:        1/       1   SL:        2/       2
+  PP:        0/       0   PD:        0/       0
+  PL:        0/       0   DD:        1/       1
+  DL:        2/       2   LL:        3/       3
+ Based on Schwartz screen values for each shell, the number of integrals has been estimated:
+        9506  vs. a theoretical maximum of         5565
+
+ Type of shell quadruples, Total number, n. based on sig, number screened
+(ss|ss)           0           0           0
+(ss|sd)           1           1           0
+(ss|sl)           2           2           0
+(ss|dd)           1           1           0
+(ss|dl)           2           2           0
+(ss|ll)           3           3           0
+(sd|sd)           0           0           0
+(sd|sl)           2           2           0
+(sd|dd)           1           1           0
+(sd|dd)           2           2           0
+(sd|ll)           3           3           0
+(sl|sl)           1           1           0
+(sl|dd)           2           2           0
+(sl|dl)           4           4           0
+(sl|ll)           6           6           0
+(dd|dd)           0           0           0
+(dd|dl)           2           2           0
+(dd|ll)           3           3           0
+(dl|dl)           1           1           0
+(dl|ll)           6           6           0
+(ll|ll)           3           3           0
+Two-electron integrals (in-core):  0 min   0.001 sec
+
+ Eigenvalues for core Hamiltonian (UHF initial guess):
+   -31.94773    -7.66761    -7.45404    -7.45404    -7.45404
+    -3.28981    -3.28981    -3.28981    -3.28981    -3.28981
+    -3.26737    -3.08989    -3.08989    -3.08989
+
+ Starting UHF cycles: cycle, etot, deltae, deltapa, deltapb
+  1      -72.2681088420      -72.2681088420        0.0000000000        0.0000000000
+  2      -73.5181103649       -1.2500015229        0.0000000000        0.0000000000
+  3      -74.1420320020       -0.6239216371        0.0000000000        0.0000000000
+  4      -74.4596435837       -0.3176115817        0.0000000000        0.0000000000
+  5      -74.6205267842       -0.1608832005        0.0000000000        0.0000000000
+ Starting DIIS
+  6      -74.7015948960       -0.0810681118        0.0000000000        0.0000000000
+  7      -74.7831776051       -0.0815827091        0.0000000000        0.0000000000
+  8      -74.7831805326       -0.0000029274        0.0000000000        0.0000000000
+  9      -74.7831809077       -0.0000003751        0.0000000000        0.0000000000
+ 10      -74.7831809121       -0.0000000044        0.0000000000        0.0000000000
+ 11      -74.7831809125       -0.0000000004        0.0000000000        0.0000000000
+ SCF Converged
+ Final Alpha Eigenvalues:
+   -20.71192    -1.40849    -0.70085    -0.70085    -0.60458
+     1.33572     1.33572     1.39544     1.45692     2.24249
+     2.24249     2.29882     2.29882     2.31877
+ Final Beta  Eigenvalues:
+   -20.63276    -1.07136    -0.51595     0.42782     0.42782
+     1.44074     1.55549     1.55700     1.55700     2.39632
+     2.40487     2.40487     2.43679     2.43679
+In-core UHF:  0 min   0.003 sec
+Total wall time:  0 min   0.008 sec
